@@ -1,1 +1,1 @@
-{"scyllacrack":"11312","dmstool":"25","server-live":"trx1.pingloka.com","server-backup1":"trx1.pingloka.com","server-backup2":"trx.homedesigndecorating.com","collectionRoute":"customer","collectionVersion":"Versi 1.0"}
+{"scyllacrack":"11312","dmstool":"25","server-live":"trx.pingloka.com","server-backup1":"trx1.pingloka.com","server-backup2":"trx.homedesigndecorating.com","collectionRoute":"customer","collectionVersion":"Versi 1.0"}
